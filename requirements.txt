@@ -1,0 +1,4 @@
+flask
+google-cloud-firestore
+requests
+gunicorn  # For production
